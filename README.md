@@ -275,3 +275,5 @@ No automated tests are currently included in the repository. The Spring Boot tes
 ## License
 
 No license file is present in this repository. All rights are reserved by the author unless otherwise stated.
+#   S m a r t - N o t e s  
+ 
